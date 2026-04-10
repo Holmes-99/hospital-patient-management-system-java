@@ -70,6 +70,10 @@ This system simulates hospital operations by managing patients, doctors, departm
 - Sorted patients by bill amount
 - Individual patient bill
 - Total hospital billing
+## Example Services
+- X-ray
+- MRI
+- Blood Test  
 
 ## Course Info
 - Course: COMP2310 — Object-Oriented Programming
